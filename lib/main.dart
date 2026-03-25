@@ -1,17 +1,10 @@
 import 'package:flutter/material.dart';
+import 'app.dart';
 
-void main() {
+
+
+void main() 
+{
   runApp(const Ecommerce());
 }
 
-class Ecommerce extends StatelessWidget{
-  const Ecommerce({super.key});
-
-  @override
-  Widget build(BuildContext context)
-  {
-      return MaterialApp(
-         title:"asif",
-      );
-  }
-}
